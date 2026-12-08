@@ -6,5 +6,5 @@ Welcome to My GitHub Profile! I'm glad you stopped by, my name is Luke Blommeste
 - 🌱 I’m currently reading about the distributed systems, poker, and biosensors!
 - 📫 How to reach me: lukeblommesteyn[at]gmail.com
 
-Learn more about me [here](https://lukeblom.vercel.app)
+Learn more about me [here]([https://lukeblom.vercel.app](https://lukeblom.fyi/?ref=github))
 
